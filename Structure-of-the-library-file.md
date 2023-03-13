@@ -9,7 +9,7 @@ The `library.json` file should conform to the schema present at [`library.schema
       - `content` - a markdown string with content of the snippet. Mutually exclusive with `contentUrl`.
       - `contentUrl` - an URL which serves a markdown text with content of the snippet. Mutually exclusive with `content`. See "Content URL" below.  
 Note that polyglots usually do not provide any code, because the language is not known. However, they can still provide some markdown with general remarks, pseudocode, etc. and it will be used by translations which do not provide their own content.
-      - `tags` - an array of tags. Reserved for future use, currently empty.
+      - `tags` - an array of tags.
     - `translations` - collection of translations of the idea into specific languages
       - Properties from the sibling `stencil` - every translation in a polyglot inherits values of properties from the polyglot's `stencil`, and can explicitly override them if necessary. The `contentUrl` property is expected to be explicitly provided by majority of polyglot translations.
       - `language` - language of a kata this snippet is applicable for. See "Languages" below. Mutually exclusive with `languages`.
@@ -22,8 +22,8 @@ Note that polyglots usually do not provide any code, because the language is not
       - `languages` - a set of languages of a kata this snippet is applicable for. See "Languages" below. Mutually exclusive with `language`.
       - `content` - a markdown string with content of the snippet. Mutually exclusive with `contentUrl`.
       - `contentUrl` - an URL which serves a markdown text with content of the snippet. Mutually exclusive with `content`. See "Content URL" below.
-      - `tags` - an array of tags. Reserved for future use, currently empty.
-  - `tags` - an empty array, currently not used
+      - `tags` - an array of tags.
+  - `tags` - Metadata of tags. An empty array, currently not used, reserved for future use.
 
 
 
